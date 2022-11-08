@@ -1,0 +1,1 @@
+[Web22 그룹 노션](https://candy-yam-479.notion.site/Naver-Boost-Camp-Web22-fc6b0653f25d4e5f9b6db4f8cb882598)
