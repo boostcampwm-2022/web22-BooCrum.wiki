@@ -1,5 +1,12 @@
-### Ground Rule
+## Ground Rule
 
-* [스크럼 이벤트 및 산출물 관리]()
+* [스크럼 이벤트 및 산출물 관리](https://github.com/boostcampwm-2022/web22/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B0%8F-%EC%82%B0%EC%B6%9C%EB%AC%BC-%EA%B4%80%EB%A6%AC)
 * [업무 구분](https://github.com/boostcampwm-2022/web22/wiki/%EC%97%85%EB%AC%B4-%EA%B5%AC%EB%B6%84)
-* [역할 분담]()
+* [역할 분담](https://github.com/boostcampwm-2022/web22/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
+
+## Convention
+
+* [Git 브랜치 전략](https://github.com/boostcampwm-2022/web22/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+* [Pull Request](https://github.com/boostcampwm-2022/web22/wiki/Pull-Request)
+* [Commit 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+* [코딩 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
