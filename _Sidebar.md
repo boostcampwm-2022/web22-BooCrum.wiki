@@ -12,6 +12,13 @@
 * [Commit 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [코딩 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
+<details>
+<summary><h2>멘토링</h2></summary>
+
+- [[킥오프] 멘토링]()
+
+</details>
+
 ## 참고문서
 
 * [GitHub Wiki 작성법](https://github.com/boostcampwm-2022/web22/wiki/GitHub-Wiki-%EC%9E%91%EC%84%B1%EB%B2%95)
