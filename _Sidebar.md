@@ -17,7 +17,7 @@
 ## 컨벤션
 
 * [Git 브랜치 전략](https://github.com/boostcampwm-2022/web22/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
-* [Pull Request](https://github.com/boostcampwm-2022/web22/wiki/Pull-Request)
+* [Pull Request 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/Pull-Request)
 * [Commit 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [코딩 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
