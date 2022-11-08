@@ -3,6 +3,7 @@
 * [스크럼 이벤트 및 산출물 관리](https://github.com/boostcampwm-2022/web22/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B0%8F-%EC%82%B0%EC%B6%9C%EB%AC%BC-%EA%B4%80%EB%A6%AC)
 * [업무 구분](https://github.com/boostcampwm-2022/web22/wiki/%EC%97%85%EB%AC%B4-%EA%B5%AC%EB%B6%84)
 * [역할 분담](https://github.com/boostcampwm-2022/web22/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
+* [Workspace](https://github.com/boostcampwm-2022/web22/wiki/Workspace)
 
 ## Convention
 
