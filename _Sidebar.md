@@ -39,15 +39,6 @@
 
 <h2>애자일 프로세스</h2>
 
-<details>
-<summary><h3>데일리 스크럼</h3></summary>
-
-- [[Week1-Day1] 팀 빌딩](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day1%5D-%ED%8C%80-%EB%B9%8C%EB%94%A9)
-- [[Week1-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-</details>
-
-
 <!--------------------------->
 <!-- 데일리 스크럼 카테고리 -->
 <!--------------------------->
