@@ -1,6 +1,6 @@
-<!---------------------------->
-<!-- 그라운드 룰 부분 시작  -->
-<!---------------------------->
+<!-------------------------->
+<!-- 그라운드 룰 카테고리  -->
+<!-------------------------->
 
 ## 그라운드 룰
 
@@ -10,9 +10,9 @@
 * [Workspace](https://github.com/boostcampwm-2022/web22/wiki/Workspace)
 
 
-<!----------------------->
-<!-- 컨벤션 부분 시작  -->
-<!----------------------->
+<!--------------------->
+<!-- 컨벤션 카테고리  -->
+<!--------------------->
 
 ## 컨벤션
 
@@ -22,86 +22,9 @@
 * [코딩 컨벤션](https://github.com/boostcampwm-2022/web22/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 
-<!----------------------------->
-<!-- 데일리 스크럼 부분 시작 -->
-<!----------------------------->
-
-<details>
-<summary><h2>데일리 스크럼</h2></summary>
-
-- [[Week1-Day1] 팀 빌딩](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day1%5D-%ED%8C%80-%EB%B9%8C%EB%94%A9)
-- [[Week1-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
-
-</details>
-
-
-<!----------------------------->
-<!-- 스프린트 리뷰 부분 시작 -->
-<!----------------------------->
-
-<details>
-<summary><h2>스프린트 리뷰</h2></summary>
-
-</details>
-
-<details>
-
-
-<!----------------------------->
-<!-- 스프린트 회고 부분 시작 -->
-<!----------------------------->
-
-<summary><h2>스프린트 회고</h2></summary>
-
-</details>
-
-
 <!-------------------->
-<!-- 기획 부분 시작 -->
+<!-- 멘토링 카테고리 -->
 <!-------------------->
-
-<details>
-<summary><h2>기획</h2></summary>
-
-- [[Week1-Day1] 기획](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day1%5D-%EA%B8%B0%ED%9A%8D)
-- [[Week1-Day2] 기획](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day2%5D-%EA%B8%B0%ED%9A%8D)
-
-</details>
-
-
-<!-------------------->
-<!-- 개발 부분 시작 -->
-<!-------------------->
-
-<details>
-<summary><h2>개발</h2></summary>
-
-</details>
-
-
-<!---------------------------------->
-<!-- 테스트 및 리팩토링 부분 시작 -->
-<!---------------------------------->
-
-<details>
-<summary><h2>테스트 및 리팩토링</h2></summary>
-
-</details>
-
-
-<!--------------------------->
-<!-- 트러블 슈팅 부분 시작 -->
-<!--------------------------->
-
-<details>
-<summary><h2>트러블 슈팅</h2></summary>
-
-</details>
-
-
-<!---------------------->
-<!-- 멘토링 부분 시작 -->
-<!---------------------->
 
 <details>
 <summary><h2>멘토링</h2></summary>
@@ -110,10 +33,101 @@
 
 </details>
 
+<!----------------------------->
+<!-- 애자일 프로세스 카테고리 -->
+<!----------------------------->
+
+<h2>애자일 프로세스</h2>
+
+<details>
+<summary><h3>데일리 스크럼</h3></summary>
+
+- [[Week1-Day1] 팀 빌딩](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day1%5D-%ED%8C%80-%EB%B9%8C%EB%94%A9)
+- [[Week1-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+</details>
+
+
+<!--------------------------->
+<!-- 데일리 스크럼 카테고리 -->
+<!--------------------------->
+
+<details>
+<summary><h3>데일리 스크럼</h3></summary>
+
+- [[Week1-Day1] 팀 빌딩](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day1%5D-%ED%8C%80-%EB%B9%8C%EB%94%A9)
+- [[Week1-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
+</details>
+
+
+<!--------------------------->
+<!-- 스프린트 리뷰 카테고리 -->
+<!--------------------------->
+
+<details>
+<summary><h3>스프린트 리뷰</h3></summary>
+
+</details>
+
+<details>
+
+
+<!--------------------------->
+<!-- 스프린트 회고 카테고리 -->
+<!--------------------------->
+
+<summary><h3>스프린트 회고</h3></summary>
+
+</details>
+
+
+<!------------------>
+<!-- 기획 카테고리 -->
+<!------------------>
+
+<details>
+<summary><h3>기획</h3></summary>
+
+- [[Week1-Day1] 기획](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day1%5D-%EA%B8%B0%ED%9A%8D)
+- [[Week1-Day2] 기획](https://github.com/boostcampwm-2022/web22/wiki/%5BWeek1-Day2%5D-%EA%B8%B0%ED%9A%8D)
+
+</details>
+
+
+<!----------------------->
+<!-- 개발 부분 카테고리 -->
+<!----------------------->
+
+<details>
+<summary><h3>개발</h3></summary>
+
+</details>
+
+
+<!------------------------------->
+<!-- 테스트 및 리팩토링 카테고리 -->
+<!------------------------------->
+
+<details>
+<summary><h3>테스트 및 리팩토링</h3></summary>
+
+</details>
+
 
 <!------------------------->
-<!-- 참고 문서 부분 시작 -->
+<!-- 트러블 슈팅 카테고리 -->
 <!------------------------->
+
+<details>
+<summary><h3>트러블 슈팅</h3></summary>
+
+</details>
+
+
+<!----------------------->
+<!-- 참고 문서 카테고리 -->
+<!----------------------->
 
 ## 참고문서
 
