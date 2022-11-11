@@ -53,12 +53,12 @@
 
 ### 프로토타입 설계
 
-[https://www.figma.com/file/dRPL0Sl74zPA6iPbkWBeYQ/prototype?node-id=14%3A10](https://www.figma.com/file/dRPL0Sl74zPA6iPbkWBeYQ/prototype?node-id=14%3A10)
+[부끄럼 프로토타입](https://www.figma.com/file/dRPL0Sl74zPA6iPbkWBeYQ/prototype?node-id=14%3A10)
 
 ### ERD 설계
 
-[[boocrum](https://www.erdcloud.com/d/6erYNHhg89b3Qr4kA)](https://www.erdcloud.com/d/6erYNHhg89b3Qr4kA)
+[부끄럼 ERD](https://www.erdcloud.com/d/6erYNHhg89b3Qr4kA)
 
 ### 발표자료
 
-[[[Week1-Day5] 설계 공유 대비](https://www.notion.so/Week1-Day5-a4526a04c0974d5bb9a960881a38d669)](https://www.notion.so/Week1-Day5-a4526a04c0974d5bb9a960881a38d669)
+[[Week1-Day5] 설계 공유 대비](https://www.notion.so/Week1-Day5-a4526a04c0974d5bb9a960881a38d669)
