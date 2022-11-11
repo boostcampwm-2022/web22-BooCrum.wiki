@@ -1,3 +1,5 @@
+작성일시 : 2022년 11월 11일 오후 4시 ~ 5시
+
 ## 설계 공유 소감
 
 ![image](https://user-images.githubusercontent.com/68031450/201294151-e7057cdc-04e8-4e09-91e6-a9c9a3b1432b.png)
