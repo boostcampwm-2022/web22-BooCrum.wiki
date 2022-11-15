@@ -52,6 +52,7 @@
 - [[Week1-Day3] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[Week1-Day4] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day4%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[Week1-Day5] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day5%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [[Week2-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
