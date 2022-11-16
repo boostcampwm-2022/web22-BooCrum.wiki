@@ -103,6 +103,8 @@
 <details>
 <summary><h3>트러블 슈팅</h3></summary>
 
+- [[Week2-Day3] FE 트러블슈팅 - 개발초기 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2---Day3%5D-FE-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85---%EA%B0%9C%EB%B0%9C%EC%B4%88%EA%B8%B0-%EC%BB%A8%EB%B2%A4%EC%85%98)
+
 </details>
 
 
