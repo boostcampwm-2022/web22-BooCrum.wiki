@@ -23,3 +23,51 @@ Booscrum은 미래의 부스트캠퍼들을 위해, 그리고 스크럼 경험�
 
 ## Booscrum의 주요 기능
 Booscrum은 '화이트 보드', '실시간 공동 작업', '템플릿' 기능을 제공합니다.
+
+### 1. 화이트보드
+**온라인 화이트보드**에 포스트잇을 붙이며 함께 브레인스토밍하여 아이디어를 개발하고 스크럼 회고, 팀 회고를 진행할 수 있습니다.
+![화이트보드 프로토타입](https://user-images.githubusercontent.com/52180188/202503952-e4830677-bfc8-44a6-be49-e65d002c29a1.png)
+하단 툴킷의 아이콘을 클릭해 **드로잉 펜**, **포스트잇, 섹션** 등을 캔버스에 삽입하여  팀원들과 아이디어를 공유하고 시각화 할 수 있습니다.
+
+### 2. 실시간 공동 작업
+![실시간 공동 작업 프로토타입](https://user-images.githubusercontent.com/52180188/202504060-2abd633e-284a-42d1-b641-3618759a3948.png)
+팀원이 모두 분산되어 원격 근무하고 있는 환경에서도 언제 어디서나 같은 공간에 있는 것처럼 ****온라인 화이트보드에 **공동으로 작업하고 이를 실시간으로 확인**할 수 있습니다.
+
+### 3. Templating
+![templating 프로토타입](https://user-images.githubusercontent.com/52180188/202504169-3e031d86-7ad0-48b6-8307-180f0bb88304.png)
+![templating 프로토타입 2](https://user-images.githubusercontent.com/52180188/202504263-fadf227e-fa6b-4e1d-b274-c2187c9dd6e5.png)
+스크럼 회고 템플릿을 제공하여 무엇을 해야할지 고민없이  빠르고 명확하게 시작할 수 있습니다.
+
+## 설계
+### 그라운드 룰
+- [스크럼 이벤트 및 산출물 관리](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EC%8A%A4%ED%81%AC%EB%9F%BC-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EB%B0%8F-%EC%82%B0%EC%B6%9C%EB%AC%BC-%EA%B4%80%EB%A6%AC)
+- [업무 구분](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EC%97%85%EB%AC%B4-%EA%B5%AC%EB%B6%84)
+- [역할 분담](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EC%97%AD%ED%95%A0-%EB%B6%84%EB%8B%B4)
+- [워크 스페이스](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Workspace)
+### 프로덕트 백로그
+- [프로덕트 백로그 링크](https://candy-yam-479.notion.site/product-backlog-d3739457552142ecb0b7962f106cd1e8)
+### 프로토타입
+- [프로토타입(Figma)](https://www.figma.com/file/dRPL0Sl74zPA6iPbkWBeYQ/prototype?node-id=14%3A10)
+### ERD
+- [ERD(erdCloud)](https://www.erdcloud.com/d/6erYNHhg89b3Qr4kA)
+### 컨벤션
+- [Git Branch 전략](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+- [PR 전략](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Pull-Request)
+- [Commit 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [코딩(네이밍) 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98) 
+### 기술 스택
+<html>
+<body>
+<!--StartFragment-->
+division | stack
+-- | --
+Web | …
+Front-end | React, TypeScript, styled-component, Recoil
+Back-end | TypeScript, NestJS, TypeORM, MySQL…
+Production | NginX, pm2
+Code Management | Git, GitHub, husky
+Formatting | eslint, prettier
+Project Manager | NPM
+<!--EndFragment-->
+</body>
+</html>
