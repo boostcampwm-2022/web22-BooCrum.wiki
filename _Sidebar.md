@@ -21,7 +21,6 @@
 * [Commit 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Commit-%EC%BB%A8%EB%B2%A4%EC%85%98)
 * [코딩 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-
 <!-------------------->
 <!-- 멘토링 카테고리 -->
 <!-------------------->
@@ -32,17 +31,6 @@
 - [[킥오프] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5B%ED%82%A5%EC%98%A4%ED%94%84%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [[Week1] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [[Week2] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
-
-</details>
-
-<!-------------------->
-<!-- 기술문서 카테고리 -->
-<!-------------------->
-
-<details>
-<summary><h2>기술 문서 </h2></summary>
-
-
 
 </details>
 
@@ -121,6 +109,13 @@
 
 </details>
 
+<!-------------------->
+<!-- 기술문서 카테고리 -->
+<!-------------------->
+
+<h2> 기술문서 </h2>
+
+- [Git Hooks와 커밋 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Git-Hooks%EC%99%80-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 <!----------------------->
 <!-- 참고 문서 카테고리 -->
