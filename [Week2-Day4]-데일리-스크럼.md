@@ -22,7 +22,7 @@
 - 발생한 이슈
     - DTO로 했을 때 특정 칼럼(FK)에만 값이 insert 않는 경우 발생
         
-        ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ec026f48-16f1-42da-a458-9326f46435e5/Untitled.png)
+        ![Untitled](![image](https://user-images.githubusercontent.com/52180188/202377477-194eb7f0-b019-472c-9ee5-695582de3e05.png))
         
     - createQueryBuilder로 해결
 - 오늘 할 일
