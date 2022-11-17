@@ -68,6 +68,7 @@
 <summary><h3>스프린트 리뷰</h3></summary>
 
 - [[Week1] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
+- [[Week2] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
 
 </details>
 
