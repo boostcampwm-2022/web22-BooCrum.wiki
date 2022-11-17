@@ -45,7 +45,7 @@
 <!--------------------------->
 
 <details>
-<summary><h3>데일리 스크럼</h3></summary>
+<summary><strong>데일리 스크럼</strong></summary>
 
 - [[Week1-Day1] 팀 빌딩](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day1%5D-%ED%8C%80-%EB%B9%8C%EB%94%A9)
 - [[Week1-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
@@ -64,7 +64,7 @@
 <!--------------------------->
 
 <details>
-<summary><h3>스프린트 리뷰</h3></summary>
+<summary><strong>스프린트 리뷰</strong></summary>
 
 - [[Week1] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
 - [[Week2] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
@@ -76,7 +76,7 @@
 <!--------------------------->
 
 <details>
-<summary><h3>스프린트 회고</h3></summary>
+<summary><strong>스프린트 회고</strong></summary>
 
 - [[Week1] 스프린트 회고](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0)
 
@@ -88,7 +88,7 @@
 <!------------------>
 
 <details>
-<summary><h3>기획</h3></summary>
+<summary><strong>기획</strong></summary>
 
 - [[Week1-Day1] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day1%5D-%EA%B8%B0%ED%9A%8D)
 - [[Week1-Day2] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day2%5D-%EA%B8%B0%ED%9A%8D)
@@ -103,7 +103,7 @@
 <!------------------------->
 
 <details>
-<summary><h3>트러블 슈팅</h3></summary>
+<summary><strong>트러블 슈팅</strong></summary>
 
 - [[Week2-Day3] FE 트러블슈팅 - 개발초기 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2---Day3%5D-FE-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85---%EA%B0%9C%EB%B0%9C%EC%B4%88%EA%B8%B0-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
