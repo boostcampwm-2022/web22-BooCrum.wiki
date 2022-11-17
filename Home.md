@@ -59,6 +59,7 @@ Booscrum은 '화이트 보드', '실시간 공동 작업', '템플릿' 기능을
 <html>
 <body>
 <!--StartFragment-->
+
 division | stack
 -- | --
 Web | …
@@ -68,6 +69,8 @@ Production | NginX, pm2
 Code Management | Git, GitHub, husky
 Formatting | eslint, prettier
 Project Manager | NPM
+
+
 <!--EndFragment-->
 </body>
 </html>
