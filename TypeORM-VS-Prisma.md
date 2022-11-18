@@ -1,4 +1,4 @@
-원글: https://github.com/boostcampwm-2022/web22-BooCrum/wiki
+원글: https://candy-yam-479.notion.site/TypeORM-VS-Prisma-d7d14a77c1a844f3bcd2b21c7479ebc2
 
 ## 1. ORM (Object Relation Mapping: 객체 관계 매핑)
 
