@@ -1,3 +1,5 @@
+원글: https://github.com/boostcampwm-2022/web22-BooCrum/wiki
+
 ## 1. ORM (Object Relation Mapping: 객체 관계 매핑)
 
 ### 1.1. ORM이란
