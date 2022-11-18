@@ -116,7 +116,7 @@
 <details>
 <summary><strong>기타 산출물</strong></summary>
 
--[[Week2] 피어 세션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
+- [[Week2] 피어 세션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2%5D-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98)
 
 </details>
 
