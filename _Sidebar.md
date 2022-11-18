@@ -127,7 +127,7 @@
 <h2> 기술문서 </h2>
 
 - [Git Hooks와 커밋 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Git-Hooks%EC%99%80-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [CI/CD와 Github Hooks](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/CI-CD%EC%99%80-Github-Action)
+- [CI/CD와 Github Actions](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/CI-CD%EC%99%80-Github-Action)
 - [TypeORM vs Prisma](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/TypeORM-VS-Prisma)
 
 <!----------------------->
