@@ -1,3 +1,7 @@
+- 작성자: J159_이진우
+
+---
+
 원글: https://candy-yam-479.notion.site/TypeORM-VS-Prisma-d7d14a77c1a844f3bcd2b21c7479ebc2
 
 ## 1. ORM (Object Relation Mapping: 객체 관계 매핑)
