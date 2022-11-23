@@ -1,3 +1,7 @@
+- 작성자: J045_김영호
+
+---
+
 ## Migration과 Synchronize
 
 ### `synchronize`와 `migration`
