@@ -41,6 +41,20 @@
 
 <h2>애자일 프로세스</h2>
 
+<!------------------>
+<!-- 기획 카테고리 -->
+<!------------------>
+
+<details>
+<summary><strong>기획</strong></summary>
+
+- [[Week1-Day1] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day1%5D-%EA%B8%B0%ED%9A%8D)
+- [[Week1-Day2] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day2%5D-%EA%B8%B0%ED%9A%8D)
+- [[Week1-Day3] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day3%5D-%EA%B8%B0%ED%9A%8D)
+- [[Week1 Day4] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day4%5D-%EA%B8%B0%ED%9A%8D)
+
+</details>
+
 <!--------------------------->
 <!-- 데일리 스크럼 카테고리 -->
 <!--------------------------->
@@ -87,22 +101,6 @@
 
 </details>
 
-
-<!------------------>
-<!-- 기획 카테고리 -->
-<!------------------>
-
-<details>
-<summary><strong>기획</strong></summary>
-
-- [[Week1-Day1] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day1%5D-%EA%B8%B0%ED%9A%8D)
-- [[Week1-Day2] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day2%5D-%EA%B8%B0%ED%9A%8D)
-- [[Week1-Day3] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day3%5D-%EA%B8%B0%ED%9A%8D)
-- [[Week1 Day4] 기획](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek1-Day4%5D-%EA%B8%B0%ED%9A%8D)
-
-</details>
-
-
 <!------------------------->
 <!-- 트러블 슈팅 카테고리 -->
 <!------------------------->
@@ -127,11 +125,14 @@
 
 </details>
 
-<!-------------------->
+<!---------------------->
 <!-- 기술문서 카테고리 -->
-<!-------------------->
+<!---------------------->
 
 <h2> 기술문서 </h2>
+
+<details>
+<summary><strong> Week2 </strong></summary>
 
 - [Git Hooks와 커밋 컨벤션](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Git-Hooks%EC%99%80-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [CI/CD와 Github Actions](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/CI-CD%EC%99%80-Github-Action)
@@ -139,7 +140,15 @@
 - [Redux vs Recoil](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/Redux-vs-Recoil)
 - [멀티플레이(협업 기능) 방식에 대한 고찰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EB%A9%80%ED%8B%B0%ED%94%8C%EB%A0%88%EC%9D%B4(%ED%98%91%EC%97%85-%EA%B8%B0%EB%8A%A5)%EB%B0%A9%EC%8B%9D%EC%97%90-%EB%8C%80%ED%95%9C-%EA%B3%A0%EC%B0%B0)
 - [CRA에서 alias 설정](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/CRA%EC%97%90%EC%84%9C-alias-%EC%84%A4%EC%A0%95)
+
+</details>
+
+<details>
+<summary><strong> Week3 </strong></summary>
+
 - [TypeORM: synchronize 대신 migration](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/TypeORM:-synchronize-%EB%8C%80%EC%8B%A0-migration)
+
+</details>
 
 <!----------------------->
 <!-- 참고 문서 카테고리 -->
