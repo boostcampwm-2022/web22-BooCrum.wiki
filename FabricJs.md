@@ -1,3 +1,7 @@
+작성자: J201_최명성
+
+---
+
 - <a href="#Init"> Init </a>
 
 ## Init
