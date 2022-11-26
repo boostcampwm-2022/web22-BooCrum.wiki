@@ -150,6 +150,7 @@
 <summary><strong> Week3 </strong></summary>
 
 - [TypeORM: synchronize 대신 migration](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/TypeORM:-synchronize-%EB%8C%80%EC%8B%A0-migration)
+- [SVG 더 잘 활용해보기: 커스텀](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/SVG-%EB%8D%94-%EC%9E%98-%ED%99%9C%EC%9A%A9%ED%95%B4%EB%B3%B4%EA%B8%B0:--%EC%BB%A4%EC%8A%A4%ED%85%80)
 
 </details>
 
