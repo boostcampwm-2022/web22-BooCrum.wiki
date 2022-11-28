@@ -32,3 +32,40 @@
 ### 데모 시나리오
 
 - [https://candy-yam-479.notion.site/product-backlog-d3739457552142ecb0b7962f106cd1e8](https://www.notion.so/product-backlog-d3739457552142ecb0b7962f106cd1e8)
+
+## 개인 주간 스프린트
+
+### 영호
+
+- 
+
+### 성훈
+
+- workspace 접근권한 수정
+- object type 정의 및 포멧팅 함수 구현
+- object 생성 소켓 구현
+    - 본인의 message filtering 로직 구현
+    - client to server 로직 구현
+    - server to client 로직 구현
+- object 수정 소켓 구현
+- object 삭제 소켓 구현
+- workspace 소켓 초기화 구현
+
+### 진우
+
+- 
+
+### 효정
+
+- workspace url 설정
+- share 모달 구현
+    - share 모달 컴포넌트 구현
+    - copy link 구현
+- 헤더 - 접속중인 사용자 표시 구현
+    - user enter 시 컴포넌트 추가
+
+### 명성
+
+- Object(섹션, 포스트잇) default class 정의
+- 텍스트 편집 모드 구현
+- 읽기 권한 유저가 편집하지 못하게 설정
