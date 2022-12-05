@@ -24,7 +24,7 @@
 
 ### 데모 시나리오
 
-- [데모 시나리오](https://www.notion.so/3f2dcafe388942748cb2e58d405770d5)
+- [데모 시나리오](https://candy-yam-479.notion.site/3f2dcafe388942748cb2e58d405770d5?v=237469a0c56d41a8a31f92f9f18d5640)
 
 ---
 
