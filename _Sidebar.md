@@ -33,6 +33,7 @@
 - [[Week2] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek2%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [[Week3] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek3%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
 - [[Week4] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek4%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [[Week5] 멘토링](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek5%5D-%EB%A9%98%ED%86%A0%EB%A7%81)
 
 </details>
 
