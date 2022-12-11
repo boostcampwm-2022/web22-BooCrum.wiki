@@ -186,6 +186,7 @@
 
 <details>
 <summary><strong> Week5 </strong></summary>
+
 - [소켓이벤트 전송 최적화를 위한 batching + web worker 환경 구축(with react)](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%EC%86%8C%EC%BC%93%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%84%EC%86%A1-%EC%B5%9C%EC%A0%81%ED%99%94%EB%A5%BC-%EC%9C%84%ED%95%9C-batching---web-worker-%ED%99%98%EA%B2%BD-%EA%B5%AC%EC%B6%95(with-react))
 
 </details>
