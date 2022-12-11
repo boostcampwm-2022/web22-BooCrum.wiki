@@ -183,6 +183,13 @@
 
 </details>
 
+
+<details>
+<summary><strong> Week4 </strong></summary>
+- [소켓이벤트 전송 최적화를 위한 batching + web worker 환경 구축(with react)]()
+
+</details>
+
 <!----------------------->
 <!-- 참고 문서 카테고리 -->
 <!----------------------->
