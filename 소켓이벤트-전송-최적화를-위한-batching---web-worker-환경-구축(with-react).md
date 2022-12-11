@@ -7,7 +7,8 @@
 
 후자의 경우 현재 너무 많은 이벤트를 발생시킨다는 문제점이 있다.
 
-![move pointer 발생 주기](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9eb6e0e9-fdc2-4691-a4c9-58c833ba70e0/Untitled.png)
+![image](https://user-images.githubusercontent.com/72279836/206903686-ff602940-471f-4633-bb03-4fe085e1db2b.png)
+
 
 move pointer 발생 주기
 
@@ -49,11 +50,11 @@ throtte는 간단하게 요청을 제한할 수 있지만 특정 상태를 손�
 
 그래서 buffer에 이벤트 메시지를 저장해놨다가 batch, 일괄 처리 방법을 선택했다.
 
-![batch 도입 전 아키텍처](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/5743e112-075e-4510-a15d-b9294c81c10e/IMG_8CA50ED39B29-1.jpeg)
+![image](https://user-images.githubusercontent.com/72279836/206903709-0891eae0-b8a6-4fc2-9664-24ce427706c6.png)
 
 batch 도입 전 아키텍처
 
-![batch 도입 후 아키텍처](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b4cf7362-2a33-45ac-9a89-7a94fc653a5d/IMG_969B9C50E944-1.jpeg)
+![image](https://user-images.githubusercontent.com/72279836/206903720-a7eacb8f-b063-4e08-815d-744ef60b01d2.png)
 
 batch 도입 후 아키텍처
 
@@ -71,7 +72,7 @@ batch를 위한 연산의 부담을 덜어줄 방법이 필요했고 고민한 �
 
 batch를 위한 연산을 web worker를 통해 worker thread에서 진행하면 이벤트수를 줄이면서도 연산에 대한 부담을 줄여 사용자 경험도 유지할 수 있다고 생각했다.
 
-![web worker 도입 후 아키텍처](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/12859450-af1b-45b0-bff2-5bc0a1e04a0f/IMG_589B86F7691D-1.jpeg)
+![image](https://user-images.githubusercontent.com/72279836/206903755-972f196f-43c7-4381-9840-0e92244f03ec.png)
 
 web worker 도입 후 아키텍처
 
@@ -196,13 +197,13 @@ if (fabricObject.type in ObjectType) {
 
 ### 결과
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e5c03f9c-8aef-4689-a538-07a1bca81e32/Untitled.png)
+![image](https://user-images.githubusercontent.com/72279836/206903778-3ba68446-e262-45d6-a289-75859f10f583.png)
 
 솔직히 어제 적용해서 얼마나 개선되었는지 테스트해보지는 못했다. 그래도 perfomace 측정을 해보니 worker가 잘 작동하고 있다.
 
 ### 개선 점
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e00f98c1-0cd4-4924-afdd-94fab18820e6/Untitled.png)
+![image](https://user-images.githubusercontent.com/72279836/206903793-48519e8e-1712-4383-b818-63cad7341b11.png)
 
 솔직히 써보기 전까지는 batch 처리에 얼마나 시간이 걸릴지 몰라서 좀 조심스럽게 단순한 role만 일단 줘봤는데 실행시간 단위가 micro seconds다
 
