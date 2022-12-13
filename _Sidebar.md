@@ -86,6 +86,7 @@
 - [[Week5-Day3] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek5-Day3%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[Week5-Day4] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek5-Day4%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [[Week6-Day1] 스프린트 계획 회의](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek6%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
+- [[Week6-Day2] 데일리 스크럼](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek6-Day2%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
