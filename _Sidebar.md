@@ -103,7 +103,7 @@
 - [[Week3] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek3%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
 - [[Week4] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek4%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
 - [[Week5] 스프린트 리뷰](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek5%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%A6%AC%EB%B7%B0)
-
+- [[Week6] 스프린트 및 부스트캠프 회고](https://github.com/boostcampwm-2022/web22-BooCrum/wiki/%5BWeek6%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EB%B0%8F-%EB%B6%80%EC%8A%A4%ED%8A%B8%EC%BA%A0%ED%94%84-%ED%9A%8C%EA%B3%A0)
 </details>
 
 <!--------------------------->
